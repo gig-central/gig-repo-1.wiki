@@ -1,5 +1,5 @@
-## ITC 260 Spring 2018 
-### Welcom to Class of Spring 2018_ITC 260_Gig Central Project
+#### Welcom to:
+### ITC260 Spring 2018 Gig Central Project
 
 ####  Central Spring 2018 Task #1
 
