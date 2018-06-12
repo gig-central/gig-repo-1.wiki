@@ -19,7 +19,7 @@ Michael Nomura - Add github Linkedin to profile
 1. Michael Nomura - Add filter() to controller - https://github.com/gig-central/gig-repo-1/commit/d4c9599dccc342a6726126252fad9c67520c873a
 1. Nicole Brown - Done. Add Date Picker feature - to make it easy to add a venue page expiry date (add a gig page has this). Report .
 1. Was researching Address Verification task. Researching API’s, but we may nix this task.
-1. Will Fisher - Research help with address verification, set up weekend time to do a google meet with team, work on burndown chart, and help with issues when they arise. Report
+1. Will Fisher - Research help with address verification, set up weekend time to do a google meet with team, work on burndown chart, and help with issues when they arise. [Report](https://docs.google.com/document/d/1_TTomdc3HpIS-JpP5ca96sHSZGbOXBaAB8EJu1kd1Qs/edit)
 1. Melissa Wong - Fix input for upload file input UI on Add Profile page, which was not rendering properly on Firefox/Edge.
 1. Melissa Wong - Fix conditional view for Login/Logout label on top nav
 1. Sean Gilliland - refactored addGig method:  checks to see if company already exists in database to reduce redundant entries. Retrieves userID from SESSION variable. PSR compliance.
