@@ -15,18 +15,18 @@ Piano Hagens - GC4: Gig Central Task _add Login Histories to the dashboard
 Michael Nomura - Add github Linkedin to profile
 
 ### Gig Central Spring 2018 Task #2 (week of May 15-22)
-Please put info identifying your work for the week of 5/15 to 5/22 here… (also place links to your work)
-Michael Nomura - Add filter() to controller - https://github.com/gig-central/gig-repo-1/commit/d4c9599dccc342a6726126252fad9c67520c873a
-Nicole Brown - Done. Add Date Picker feature - to make it easy to add a venue page expiry date (add a gig page has this). Report .
-Was researching Address Verification task. Researching API’s, but we may nix this task.
-Will Fisher - Research help with address verification, set up weekend time to do a google meet with team, work on burndown chart, and help with issues when they arise. Report
-Melissa Wong - Fix input for upload file input UI on Add Profile page, which was not rendering properly on Firefox/Edge.
-Melissa Wong - Fix conditional view for Login/Logout label on top nav
-Sean Gilliland - refactored addGig method:  checks to see if company already exists in database to reduce redundant entries. Retrieves userID from SESSION variable. PSR compliance.
-Sean Gilliland - created config_sample template with changes to handle and save sessions. Updated installation document to account for changes in gitignore and initial install configurations.
-Daniel Douglas - When password is reset, user’s new PW is written to DB, and they also receive an email with the new password. Done, as documented here.
-Hannah Lee- Working on issue #80 Venue/edit (form validation/set_select()) Report
-Piano Hagens - Task #2 Report Link
+1. Please put info identifying your work for the week of 5/15 to 5/22 here… (also place links to your work)
+1. Michael Nomura - Add filter() to controller - https://github.com/gig-central/gig-repo-1/commit/d4c9599dccc342a6726126252fad9c67520c873a
+1. Nicole Brown - Done. Add Date Picker feature - to make it easy to add a venue page expiry date (add a gig page has this). Report .
+1. Was researching Address Verification task. Researching API’s, but we may nix this task.
+1. Will Fisher - Research help with address verification, set up weekend time to do a google meet with team, work on burndown chart, and help with issues when they arise. Report
+1. Melissa Wong - Fix input for upload file input UI on Add Profile page, which was not rendering properly on Firefox/Edge.
+1. Melissa Wong - Fix conditional view for Login/Logout label on top nav
+1. Sean Gilliland - refactored addGig method:  checks to see if company already exists in database to reduce redundant entries. Retrieves userID from SESSION variable. PSR compliance.
+1. Sean Gilliland - created config_sample template with changes to handle and save sessions. Updated installation document to account for changes in gitignore and initial install configurations.
+1. Daniel Douglas - When password is reset, user’s new PW is written to DB, and they also receive an email with the new password. Done, as documented here.
+1. Hannah Lee- Working on issue #80 Venue/edit (form validation/set_select()) Report
+1. Piano Hagens - Task #2 Report Link
 
 ### Gig Central Spring 2018 Task #1(week of May 8-15)
 Will Fisher - Set up Meister Task and send email out to everyone (Done). Set up slack for Sp18_gig-central. Research for online burndown chart. Add old meister task backlog to the new meister task. Report link 
