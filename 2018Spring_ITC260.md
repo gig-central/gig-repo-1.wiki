@@ -9,7 +9,7 @@ Here are our two main user stories:
 
 ### Gig Central Spring 2018 Task #4 (week of May 22 - June 5)
 Ana- Researched Free Bug Tracker - https://tinyurl.com/potential-bugtracker
-Piano Hagens - GC4: Gig Central Task _add Login Histories to the dashboard
+Piano Hagens - [GC4: Gig Central Task](https://docs.google.com/document/d/1xiKjBm8WoSzp68iBA9ePYJg9-6GO47nUWV0TVIUboto/edit?usp=sharing) _add [Login Histories to the dashboard](https://github.com/gig-central/gig-repo-1/compare/master...sp2018_pianoBranch)
 
 ### Gig Central Spring 2018 Task #3 (week of May 22-29)
 Michael Nomura - Add github Linkedin to profile
