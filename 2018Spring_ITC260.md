@@ -29,21 +29,21 @@ Michael Nomura - Add github Linkedin to profile
 1. Piano Hagens - Task #2 Report Link
 
 ### Gig Central Spring 2018 Task #1(week of May 8-15)
-Will Fisher - Set up Meister Task and send email out to everyone (Done). Set up slack for Sp18_gig-central. Research for online burndown chart. Add old meister task backlog to the new meister task. Report link 
-Nicole Brown -Researched and fixed issue #62. This was a customer facing bug. Made minor update to the Gig Central Installation Guide. 
-Report Link
-Vanver Brown - Cleaning up the repo by reviewing the previous branches and adding new branches as necessary. Report Link
-Piano Hagens - Task #1  Report Link
-Michael Nomura - Add drop down menu to filter type of job + working on expanding search functionality (complete) - Michael Nomura - Add filter() to controller - https://github.com/gig-central/gig-repo-1/commit/305f9559d255cb1c4425815ecae2c0b33fd91948
-Piano Hagens - Create new pages on Wiki and added completed tasks list on Wiki, also new pages for formers classes
-Daniel Frey - I’m going to start diving into the CSS text issue (#60)
-Anna Wong- Drop down for state selection
-Marcus Price - working on issue #64: add a new gig bug
-Ana do Prado - pickup issue #68 - User login status
-Michael Glanz - working on reset password link
-Hannah Lee- Working on adding input masking to Add Gig Report Link
-Daniel Douglas - worked on issue #72 which is also documented in this pull request. 
-Sean Gilliland - researched CI session handling, added config files to getugnore and added starter template files for database.php and custom_config.php
-Daniel Douglas - Improved Admin dashboard as documented here
-Melissa Wong - Fix dropdown selection redundancy for employee/employer when editing profile (as logged in user)
-Melissa Wong - Fix navbar UI issues, form alignment on Add Venue form
+1. Will Fisher - Set up Meister Task and send email out to everyone (Done). Set up slack for Sp18_gig-central. Research for online burndown chart. Add old meister task backlog to the new meister task. Report link 
+1. Nicole Brown -Researched and fixed issue #62. This was a customer facing bug. Made minor update to the Gig Central Installation Guide. 
+1. Report Link
+1. Vanver Brown - Cleaning up the repo by reviewing the previous branches and adding new branches as necessary. Report Link
+1. Piano Hagens - Task #1  Report Link
+1. Michael Nomura - Add drop down menu to filter type of job + working on expanding search functionality (complete) - Michael Nomura - Add filter() to controller - https://github.com/gig-central/gig-repo-1/commit/305f9559d255cb1c4425815ecae2c0b33fd91948
+1. Piano Hagens - Create new pages on Wiki and added completed tasks list on Wiki, also new pages for formers classes
+1. Daniel Frey - I’m going to start diving into the CSS text issue (#60)
+1. Anna Wong- Drop down for state selection
+1. Marcus Price - working on issue #64: add a new gig bug
+1. Ana do Prado - pickup issue #68 - User login status
+1. Michael Glanz - working on reset password link
+1. Hannah Lee- Working on adding input masking to Add Gig Report Link
+1. Daniel Douglas - worked on issue #72 which is also documented in this pull request. 
+1. Sean Gilliland - researched CI session handling, added config files to getugnore and added starter template files for database.php and custom_config.php
+1. Daniel Douglas - Improved Admin dashboard as documented here
+1. Melissa Wong - Fix dropdown selection redundancy for employee/employer when editing profile (as logged in user)
+1. Melissa Wong - Fix navbar UI issues, form alignment on Add Venue form
