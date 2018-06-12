@@ -1,10 +1,10 @@
-#### Welcom to:
-### ITC260 Spring 2018 Gig Central Project
+### Welcom to: ITC260 Spring 2018 Gig Central Project
 
-### ITC 260 Spring 2018 will start Sprint 7: We’ll primarily be working sprint 7 of the gig central application.
+#### ITC 260 Spring 2018 will start Sprint 7: 
+We’ll primarily be working sprint 7 of the gig central application.
 Here are our two main user stories:
-As a user I need to post a gig so that I can fill a position 
-As a member I need to view a gig so that I can apply for a position
+* As a user I need to post a gig so that I can fill a position 
+* As a member I need to view a gig so that I can apply for a position
 (in the above, user implies a non-logged in person, member implies logged in student/alum, etc)
 
 ### Gig Central Spring 2018 Task #4 (week of May 22 - June 5)
